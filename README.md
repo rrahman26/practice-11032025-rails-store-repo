@@ -1,0 +1,1 @@
+# practice-11032025-rails-store-repo
